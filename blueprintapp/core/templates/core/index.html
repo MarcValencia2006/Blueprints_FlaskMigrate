@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="display-4 fw-bold text-primary">Bienvenido</h1>
+        <p class="lead">Sistema de gestión de miembros y tareas</p>
+        <hr class="my-4">
+        <div class="row mt-5">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Miembros del equipo</h5>
+                        <p class="card-text">Administra los datos de cada miembro: nombre, correo electrónico.</p>
+                        <a href="{{ url_for('bp_miembro.index') }}" class="btn btn-primary">
+                            <i class="fas fa-arrow-right"></i> Gestionar miembros
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-tasks fa-3x text-success mb-3"></i>
+                        <h5 class="card-title">Tareas pendientes</h5>
+                        <p class="card-text">Registra y da seguimiento a las tareas del proyecto.</p>
+                        <a href="{{ url_for('bp_tarea.index') }}" class="btn btn-success">
+                            <i class="fas fa-arrow-right"></i> Gestionar tareas
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
